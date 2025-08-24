@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8" />
+ <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+ <title>Clean Water & Sanitation</title>
+ <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+ <div class="container">
+ <h1>🌊 Clean Water & Sanitation</h1>
+ <p>Check if your water is safe to drink.</p>
+ <button onclick="checkWater()">Check Water Quality</button>
+
+ <div id="result"></div>
+ <audio id="safeSound" src="safe.mp3"></audio>
+ <audio id="unsafeSound" src="unsafe.mp3"></audio>
+
+ <h2>Check Water Safety on the Map</h2>
+ <div id="map" style="height: 400px; width: 100%; margin-top: 20px;"></div>
+ </div>
+
+ <script src="script.js"></script>
+
+<script
+src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCacTcw7JwS1q9yKRgm07n7JrhYzlLa-YU&callback=initMap"
+ async
+ defer
+ ></script>
+</body>
+</html>
